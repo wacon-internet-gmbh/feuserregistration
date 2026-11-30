@@ -162,7 +162,7 @@ class RegistrationController extends BaseActionController
         $user = $this->userRepository->findBy(['doiHash' => $this->request->getArgument('doihash')])->current();
 
         if ($user) {
-            if (!isset($this->settings['adminActivation']['enable']) || boolval($this->settings['adminActivation']['enable']) === false) {
+            if (!isset($this->settings['adminActivation']['enable']) || (bool)($this->settings['adminActivation']['enable']) === false) {
                 $user->setDisable(false);
                 $user->setDoiHash('');
                 $user->addFeGroup($this->settings['fegroups']['target']);

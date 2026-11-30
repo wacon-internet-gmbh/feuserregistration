@@ -3,6 +3,8 @@
 - [FEATURE] Admin Activation process
 - [TASK] Migrate findBy repository method and mail send
 - [BUGFIX] Missing hash value in DoubleOptinService on sendCredentials
+- [TASK] Remove deprecated v12 unit tests
+- [TASK] CGL Fixes
 
 # Version 3.3.2
 - [TASK] Add Dashboard to requirment because of Widget

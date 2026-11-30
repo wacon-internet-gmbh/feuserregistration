@@ -31,7 +31,6 @@ class DeclineRegistrationService extends DoubleOptinService
     /**
      * Summary of sendDeclinedInfo
      * @param User $user
-     * @return void
      */
     public function sendDeclinedInfo(User $user)
     {
