@@ -19,6 +19,9 @@ categories:
   Feuserregistration.mails:
     label: 'Emails'
     parent: Feuserregistration
+  Feuserregistration.activation:
+    label: 'Admin activation mode'
+    parent: Feuserregistration
   Feuserregistration.dev:
     label: 'Development'
     parent: Feuserregistration
@@ -108,6 +111,12 @@ settings:
     description: 'Comma-separated list of fields that are required in the registration form'
     type: string
     default: 'firstName,lastName,email,privacy'
+  feuserregistration.pages.activationPage:
+    label: 'Show activation page'
+    category: Feuserregistration.pages
+    description: 'Page id for the activation page'
+    type: int
+    default: 0
   feuserregistration.pages.verificationPage:
     label: 'Show verification page'
     category: Feuserregistration.pages
@@ -153,6 +162,24 @@ settings:
     label: 'CSV of receivers for info mail on verification'
     category: Feuserregistration.mails
     description: 'CSV of receivers for info mail on verification'
+    type: string
+    default: ''
+  feuserregistration.activation.enable:
+    label: 'Enable'
+    category: Feuserregistration.activation
+    description: 'All registrations needs to be activated by admin'
+    type: bool
+    default: false
+  feuserregistration.activation.receivers:
+    label: 'Receivers'
+    category: Feuserregistration.activation
+    description: 'CSV of receivers for admins to verify registration'
+    type: string
+    default: ''
+  feuserregistration.activation.backendGroups:
+    label: 'Receivers'
+    category: Feuserregistration.activation
+    description: 'CSV of backend user group ids that are allowed to enable users'
     type: string
     default: ''
   feuserregistration.dev.enableLog:

@@ -1,3 +1,8 @@
+# Version 3.4.0
+- [FEATURE] Add Event after user finished DOI
+- [FEATURE] Admin Activation process
+- [BUGFIX] Missing hash value in DoubleOptinService on sendCredentials
+
 # Version 3.3.2
 - [TASK] Add Dashboard to requirment because of Widget
 
@@ -39,18 +44,6 @@
 - [TASK] Remove assign to NULL
 - [TASK] Remove RenderCompileStatic from ViewHelpers
 - [WIP] Migrate constant editor to site set
-
-# Version 2.8.0
-- [FEATURE] Add Event after user finished DOI
-
-# Version dev-2.8.0-1
-- [FEATURE] Admin Activation process
-
-# Version dev-2.8.0-0
-- [WIP] Admin Activation process
-
-# Version 2.7.3
-- [BUGFIX] Missing hash value in DoubleOptinService on sendCredentials
 
 # Version 2.7.2
 - [CHANGE] Import: Check for redundance in imported csv file

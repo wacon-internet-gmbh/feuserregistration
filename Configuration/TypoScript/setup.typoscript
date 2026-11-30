@@ -39,19 +39,13 @@ plugin.tx_feuserregistration {
         }
 
         adminActivation {
-          enable = {$plugin.tx_feuserregistration.settings.adminActivation.enable}
-          receivers = {$plugin.tx_feuserregistration.settings.adminActivation.receivers}
-          backendGroups = {$plugin.tx_feuserregistration.settings.adminActivation.backendGroups}
-        }
-
-        adminActivation {
-          enable = {$plugin.tx_feuserregistration.settings.adminActivation.enable}
-          receivers = {$plugin.tx_feuserregistration.settings.adminActivation.receivers}
-          backendGroups = {$plugin.tx_feuserregistration.settings.adminActivation.backendGroups}
+          enable = {$feuserregistration.activation.enable}
+          receivers = {$feuserregistration.activation.receivers}
+          backendGroups = {$feuserregistration.activation.backendGroups}
         }
 
         pages {
-          activationPage = {$plugin.tx_feuserregistration.settings.pages.activationPage}
+          activationPage = {$feuserregistration.pages.activationPage}
           verificationPage = {$feuserregistration.pages.verificationPage}
           loginPage = {$feuserregistration.pages.loginPage}
           privacyPage = {$feuserregistration.pages.privacyPage}
