@@ -33,7 +33,8 @@ class DeclineRegistrationService extends DoubleOptinService
      * @param User $user
      * @return void
      */
-    public function sendDeclinedInfo(User $user) {
+    public function sendDeclinedInfo(User $user)
+    {
         $this->user = $user;
 
         $from = MailUtility::getSystemFrom();

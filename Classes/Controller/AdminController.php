@@ -48,7 +48,7 @@ class AdminController extends BaseActionController
         $querySettings->setIgnoreEnableFields(true);
         $querySettings->setEnableFieldsToBeIgnored(['disabled']);
         $this->userRepository->setDefaultQuerySettings($querySettings);
-        $user = $this->userRepository->findByDoiHash($hash)->current();
+        $user = $this->userRepository->findBy(['doi_hash' => $hash])->current();
 
         if ($user) {
             // check if backend login is active
@@ -80,7 +80,7 @@ class AdminController extends BaseActionController
         $querySettings->setIgnoreEnableFields(true);
         $querySettings->setEnableFieldsToBeIgnored(['disabled']);
         $this->userRepository->setDefaultQuerySettings($querySettings);
-        $user = $this->userRepository->findByDoiHash($doihash)->current();
+        $user = $this->userRepository->findBy(['doi_hash' => $doihash])->current();
 
         if (!$user) {
             throw new InvalidArgumentException();

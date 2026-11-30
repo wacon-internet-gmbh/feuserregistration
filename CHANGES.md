@@ -1,6 +1,7 @@
 # Version 3.4.0
 - [FEATURE] Add Event after user finished DOI
 - [FEATURE] Admin Activation process
+- [TASK] Migrate findBy repository method and mail send
 - [BUGFIX] Missing hash value in DoubleOptinService on sendCredentials
 
 # Version 3.3.2

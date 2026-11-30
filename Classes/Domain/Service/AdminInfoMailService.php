@@ -183,12 +183,16 @@ class AdminInfoMailService
         $url = $uriBuilder
             ->setTargetPageUid((int)$this->settings['pages']['activationPage'])
             ->setCreateAbsoluteUri(true)
+            ->setRequest($this->request)
             ->uriFor('activateForm', ['hash' => $user->getDoiHash()], 'Admin', 'Feuserregistration', 'Activate');
 
-        return $this->mail
+        $this->mail
             ->subject(LocalizationUtility::translate('register.mail.adminInfo.subject.' . self::$MODE_ACTIVATION, $this->extensionKey, [SiteUtility::getDomain()]))
-            ->html($this->getBodyHtmlForAdminInfo(self::$MODE_ACTIVATION, $user, SiteUtility::getBaseUrl(), $url))
-            ->send();
+            ->html($this->getBodyHtmlForAdminInfo(self::$MODE_ACTIVATION, $user, SiteUtility::getBaseUrl(), $url));
+
+        GeneralUtility::makeInstance(MailerInterface::class)->send($this->mail);
+
+        return true;
     }
 
     /**
